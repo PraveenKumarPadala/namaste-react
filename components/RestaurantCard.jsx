@@ -1,7 +1,7 @@
 import { IMG_ID } from "../utils/constants";
 
 const RestaurantCard = (props) => {
-  const { resData } = props;
+  const { resLists } = props;
   const {
     name,
     areaName,
@@ -10,7 +10,7 @@ const RestaurantCard = (props) => {
     avgRating,
     sla,
     cloudinaryImageId,
-  } = resData?.card?.card?.info;
+  } = resLists?.card?.card?.info;
   return (
     <div className="res-card">
       <img className="res-logo" src={IMG_ID + cloudinaryImageId} />
